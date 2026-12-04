@@ -1,0 +1,13 @@
+[package]
+name = "yargs-guru"
+version = "0.1.0"
+edition = "2024"
+description = "Yargs-style command-line argument parsing for Rust - positional arguments, options with short/long aliases, boolean flags with implicit values, defaults, typed numbers, usage text and command routing. Zero dependencies."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/StarcevAlexander/yargs-guru"
+homepage = "https://github.com/StarcevAlexander/yargs-guru"
+readme = "README.md"
+keywords = ["yargs", "cli", "args", "arguments", "parser"]
+categories = ["command-line-interface"]
+
+[dependencies]
